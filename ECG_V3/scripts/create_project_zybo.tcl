@@ -8,7 +8,7 @@ set proj  "ecg_cnn_accelerator"
 set dir   "./vivado_project"
 set part  "xc7z020clg400-1"
 
-create_project $proj $dir -part $part
+create_project -force $proj $dir -part $part
 
 # ── RTL sources ───────────────────────────────────────────────────────────────
 foreach sv_file {
