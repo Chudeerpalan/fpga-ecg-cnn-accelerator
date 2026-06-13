@@ -1,0 +1,16 @@
+# Ignore environment and secret files
+.env
+.env.*
+*.env
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore editor configs
+.vscode/
+.idea/
+
+# Ignore build and Vivado projects
+vivado_project/
+ECG_V3/vivado_project/

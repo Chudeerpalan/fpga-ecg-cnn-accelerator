@@ -68,3 +68,10 @@ data/*.zip
 *.tmp
 *.bak
 *.swp
+
+# ===============================
+# Environment and Secrets
+# ===============================
+.env
+.env.*
+*.env
